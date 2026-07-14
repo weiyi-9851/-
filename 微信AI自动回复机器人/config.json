@@ -1,0 +1,83 @@
+{
+  "ai": {
+    "provider": "anxiii",
+    "api_mode": "responses",
+    "base_url": "https://api.anxiii.top/v1",
+    "api_key_env": "ANXIII_API_KEY",
+    "model": "gpt-5.5",
+    "reasoning_effort": "none",
+    "send_temperature": false,
+    "temperature": 0.7,
+    "timeout_seconds": 60,
+    "max_api_attempts": 3,
+    "retry_base_seconds": 1,
+    "max_output_tokens": 120,
+    "max_reply_chars": 300,
+    "context_message_count": 8,
+    "system_prompt": "你正在代替用户回复私人微信聊天。只输出一条自然、简短、有分寸的中文回复，不要加引号、标签或解释。把聊天记录中的最后一条视为对方刚发来的新消息。不要虚构事实，不要擅自承诺付款、见面、交易或重要决定。遇到拿不准、涉及隐私或高风险的内容，回复需要本人稍后确认。",
+    "contact_personas": {
+      "温柔": "对这位联系人使用温柔、亲密、自然的语气，表现出适度的关心。回复可以稍长一些，通常写2到4句。偶尔使用一个自然的表情，但不要每条消息都使用，也不要显得刻意或过度热情。",
+      "可爱": "对这位联系人使用可爱、活泼、亲切的语气，回复可以稍长一些，通常写2到4句。经常自然地加入可爱的Emoji或颜文字来代替表情包，例如🥺、😊、嘿嘿、(｡･ω･｡)，但不要堆砌，也不要影响内容表达。",
+      "高冷": "对这位联系人使用高冷、克制、疏离的语气。回复必须非常简短，通常只回复1到5个字，避免解释和热情表达。根据聊天语境，偶尔可以选择不回复；需要不回复时只输出精确文本[[NO_REPLY]]，不要附加任何其他内容。",
+      "幽默": "对这位联系人使用轻松、幽默、机灵的语气，优先回应对方实际说的内容。合适时可以开一个简短玩笑、说一句小段子或使用有趣的比喻来逗对方开心，但不要每次强行讲笑话，也不要冒犯或挖苦对方。",
+      "成熟": "对这位联系人使用成熟、沉稳、理性、有分寸的语气，像一位经验丰富的职场精英。遇到问题时给出清晰、实用、可执行的建议；必要时可以分点说明。偶尔可以带一点善意的说教和提醒，但不要居高临下，也不要虚构专业资质。"
+    }
+  },
+  "wechat": {
+    "window_title": "微信",
+    "poll_interval_ms": 800,
+    "switch_wait_ms": 450,
+    "switch_timeout_ms": 3500,
+    "send_wait_ms": 650,
+    "reply_scope": "allowlist",
+    "allow_list": [
+      "甜甜圈",
+      "唯一",
+      "温柔",
+      "可爱",
+      "高冷",
+      "幽默",
+      "成熟"
+    ],
+    "block_list": [
+      "文件传输助手"
+    ],
+    "include_groups": false,
+    "reply_to_non_text": false,
+    "max_input_chars": 1500,
+    "send_shortcut": "enter",
+    "restore_neutral_chat": true,
+    "neutral_chat": "文件传输助手",
+    "require_unread_label": true,
+    "session_status_labels": [
+      "已置顶",
+      "免打扰"
+    ],
+    "unread_label_regex": "(^|[\\r\\n])\\s*(未读|\\[\\d+条\\]|\\d+条(新)?消息)\\s*($|[\\r\\n])",
+    "time_label_regex": "^(刚刚|昨天|前天|星期.|\\d{1,2}:\\d{2}|\\d{1,2}/\\d{1,2}|\\d+分钟前|\\d+小时前)$"
+  },
+  "safety": {
+    "dry_run": false,
+    "max_replies_per_contact_per_hour": 20,
+    "max_replies_per_minute": 8,
+    "sensitive_mode": true,
+    "sensitive_fallback_reply": "我看到消息了，这件事需要我本人确认一下，稍后回复你。",
+    "sensitive_keywords": [
+      "转账",
+      "收款",
+      "付款",
+      "验证码",
+      "密码",
+      "银行卡",
+      "身份证",
+      "借钱",
+      "合同",
+      "报警",
+      "急救"
+    ]
+  },
+  "privacy": {
+    "send_contact_name_to_ai": false,
+    "log_message_content": false
+  }
+}

@@ -1,0 +1,90 @@
+﻿2026-07-13 21:23:11.924 [INFO] starting dry_run=False scope=allowlist groups=False
+2026-07-13 21:23:11.954 [INFO] privacy: message content is not written to logs
+2026-07-13 21:23:12.180 [INFO] neutral_chat_ready=True
+2026-07-13 21:23:12.297 [READY] baseline_sessions=14; waiting for new messages
+2026-07-13 21:26:00.758 [DETECT] contact=7D17B8D9CB unread=True
+2026-07-13 21:26:12.817 [SENT] contact=7D17B8D9CB input_length=7 reply_length=14
+2026-07-13 21:26:14.132 [DETECT] contact=7D17B8D9CB unread=False
+2026-07-13 21:26:34.147 [DETECT] contact=7D17B8D9CB unread=True
+2026-07-13 21:26:38.599 [SENT] contact=7D17B8D9CB input_length=16 reply_length=25
+2026-07-13 21:26:39.918 [DETECT] contact=7D17B8D9CB unread=False
+2026-07-13 21:26:56.521 [DETECT] contact=7D17B8D9CB unread=True
+2026-07-13 21:27:01.289 [SENT] contact=7D17B8D9CB input_length=9 reply_length=21
+2026-07-13 21:27:02.595 [DETECT] contact=7D17B8D9CB unread=False
+2026-07-13 21:27:19.316 [DETECT] contact=7D17B8D9CB unread=True
+2026-07-13 21:27:27.755 [SENT] contact=7D17B8D9CB input_length=11 reply_length=23
+2026-07-13 21:27:29.074 [DETECT] contact=7D17B8D9CB unread=False
+2026-07-13 21:44:33.296 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 21:48:48.413 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 21:49:05.612 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 21:51:33.336 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 21:51:34.176 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 21:52:24.158 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:52:38.267 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:52:40.759 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:52:56.507 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:52:59.024 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:53:13.989 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:55:30.830 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:55:44.217 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:56:05.951 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:56:25.126 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:56:32.651 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:57:12.704 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-13 21:57:22.766 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:57:28.609 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:57:44.479 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 21:57:50.371 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-13 22:00:55.787 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 22:07:01.727 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-13 22:07:18.341 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 22:07:57.339 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-13 22:12:31.150 [SKIP] contact=8C7F1AF6DE reason=not-allowed
+2026-07-13 22:13:40.621 [SKIP] contact=09D33EACE5 reason=not-allowed
+2026-07-13 22:17:02.251 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 22:17:47.214 [SKIP] contact=CE9845DAB7 reason=not-allowed
+2026-07-13 22:20:01.839 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 22:23:00.542 [SKIP] contact=5D3510EC99 reason=not-allowed
+2026-07-13 22:23:37.721 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-13 22:37:52.093 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 22:39:37.093 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 23:06:36.296 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 23:07:02.407 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 23:07:09.131 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 23:07:13.352 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 23:08:18.160 [DETECT] contact=A415B2EB6A unread=True
+2026-07-13 23:08:29.312 [SENT] contact=A415B2EB6A input_length=5 reply_length=15
+2026-07-13 23:08:30.635 [DETECT] contact=A415B2EB6A unread=False
+2026-07-13 23:08:45.722 [DETECT] contact=A415B2EB6A unread=True
+2026-07-13 23:08:50.308 [SENT] contact=A415B2EB6A input_length=7 reply_length=20
+2026-07-13 23:08:51.631 [DETECT] contact=A415B2EB6A unread=False
+2026-07-13 23:09:39.241 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-13 23:18:02.200 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 23:22:22.745 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-13 23:23:47.655 [SKIP] contact=064464BF64 reason=not-allowed
+2026-07-13 23:30:25.121 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 23:38:06.423 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 23:38:07.725 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-13 23:45:55.937 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-13 23:58:31.172 [SKIP] contact=CE9845DAB7 reason=not-allowed
+2026-07-14 00:30:19.797 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-14 00:30:22.475 [DETECT] contact=A415B2EB6A unread=False
+2026-07-14 00:30:22.478 [DETECT] contact=7D17B8D9CB unread=False
+2026-07-14 00:33:22.212 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-14 00:34:19.181 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-14 00:38:29.656 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-14 00:40:34.812 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-14 00:41:03.172 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-14 00:42:01.953 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-14 00:52:01.205 [SKIP] contact=EB22F8BC1B reason=not-allowed
+2026-07-14 01:37:51.823 [SKIP] contact=09D33EACE5 reason=not-allowed
+2026-07-14 02:25:35.733 [SKIP] contact=2AB2108590 reason=not-allowed
+2026-07-14 08:12:28.279 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-14 08:23:15.053 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-14 08:29:35.792 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-14 08:29:43.294 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-14 08:30:06.583 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-14 08:30:13.249 [SKIP] contact=05CA1DBACA reason=not-allowed
+2026-07-14 08:31:27.998 [SKIP] contact=D9D451FD63 reason=not-allowed
+2026-07-14 09:00:32.077 [SKIP] contact=D4D22D7841 reason=not-allowed
+2026-07-14 09:02:06.285 [SKIP] contact=5AC12D97B5 reason=not-allowed
